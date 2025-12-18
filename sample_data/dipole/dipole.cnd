@@ -1,0 +1,8 @@
+gravity 0.0 0.0 0.0
+boundary 6
+dispOnFaceGroup 0 0 0 0.0
+dispOnFaceGroup 1 0 0 0.0
+dispOnFaceGroup 2 0 0 0.0
+dispOnFaceGroup 3 0 0 0.0
+dispOnFaceGroup 4 0 0 0.0
+dispOnFaceGroup 5 0 0 0.0
